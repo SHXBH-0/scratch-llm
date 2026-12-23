@@ -1,0 +1,42 @@
+[
+  {
+    "original_chars": 3005,
+    "cleaned_chars": 3005,
+    "word_count": 472,
+    "is_valid": true,
+    "filename": "ml_textbook_neural_networks.txt",
+    "saved_path": "data/interim/ml_textbook_neural_networks.txt"
+  },
+  {
+    "original_chars": 2711,
+    "cleaned_chars": 2711,
+    "word_count": 409,
+    "is_valid": true,
+    "filename": "ml_textbook_evaluation_metrics.txt",
+    "saved_path": "data/interim/ml_textbook_evaluation_metrics.txt"
+  },
+  {
+    "original_chars": 1941,
+    "cleaned_chars": 1941,
+    "word_count": 226,
+    "is_valid": true,
+    "filename": "ml_course_handbook.txt",
+    "saved_path": "data/interim/ml_course_handbook.txt"
+  },
+  {
+    "original_chars": 2545,
+    "cleaned_chars": 2545,
+    "word_count": 373,
+    "is_valid": true,
+    "filename": "ml_textbook_transformers.txt",
+    "saved_path": "data/interim/ml_textbook_transformers.txt"
+  },
+  {
+    "original_chars": 3072,
+    "cleaned_chars": 3072,
+    "word_count": 473,
+    "is_valid": true,
+    "filename": "ml_textbook_supervised.txt",
+    "saved_path": "data/interim/ml_textbook_supervised.txt"
+  }
+]

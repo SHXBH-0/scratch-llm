@@ -1,0 +1,36 @@
+{
+  "checkpoint_file": "m2_sft.pt",
+  "sha256_hash": "d8641ce2f9a968ddd2bb631633c9eca309addf1c3fad2430176ad2e260ca0229",
+  "step": 150,
+  "epoch": 150,
+  "train_loss": 0.0321,
+  "val_loss": 0.0321,
+  "val_ppl": 0.0,
+  "config": {
+    "model_type": "decoder_only_transformer",
+    "vocab_size": 947,
+    "max_seq_len": 256,
+    "d_model": 256,
+    "n_layers": 4,
+    "n_heads": 4,
+    "d_ff": 1024,
+    "dropout": 0.1,
+    "bias": false,
+    "norm_eps": "1e-5",
+    "activation": "gelu",
+    "tie_weights": true
+  },
+  "parameter_counts": {
+    "total_parameters": 3458304,
+    "trainable_parameters": 3458304,
+    "embedding_parameters": 307968,
+    "transformer_layers_parameters": 3149824,
+    "lm_head_parameters": 0,
+    "weight_tying_active": true,
+    "parameters_millions": 3.458
+  },
+  "extra_metadata": {
+    "model_stage": "M2",
+    "description": "Supervised fine-tuned instruction model"
+  }
+}

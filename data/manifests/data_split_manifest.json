@@ -1,0 +1,22 @@
+{
+  "total_passages": 34,
+  "train_passages": 27,
+  "val_passages": 3,
+  "test_passages": 4,
+  "train_ratio": 0.8,
+  "val_ratio": 0.1,
+  "test_ratio": 0.1,
+  "random_seed": 42,
+  "val_leakage_audit": {
+    "train_sentence_count": 88,
+    "leakage_count": 0,
+    "leakage_rate": 0.0,
+    "leaked_samples": []
+  },
+  "test_leakage_audit": {
+    "train_sentence_count": 88,
+    "leakage_count": 0,
+    "leakage_rate": 0.0,
+    "leaked_samples": []
+  }
+}

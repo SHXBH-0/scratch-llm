@@ -1,0 +1,37 @@
+Evaluation metrics quantitatively measure the performance of machine learning models and must be chosen carefully to match the problem objectives and class distribution.
+
+In binary classification, predictions are summarized in a 2x2 Confusion Matrix:
+- True Positive (TP): positive sample correctly predicted as positive.
+- False Positive (FP): negative sample incorrectly predicted as positive (Type I error).
+- True Negative (TN): negative sample correctly predicted as negative.
+- False Negative (FN): positive sample incorrectly predicted as negative (Type II error).
+
+Key derived classification metrics include:
+1. Accuracy: Proportion of correct predictions over total predictions:
+Accuracy = (TP + TN) / (TP + TN + FP + FN).
+Accuracy can be misleading on imbalanced datasets where predicting the majority class achieves deceptively high scores.
+
+2. Precision (Positive Predictive Value): Proportion of predicted positives that are actual positives:
+Precision = TP / (TP + FP).
+Precision is paramount in scenarios where false positives carry high cost, such as spam filtering or loan approvals.
+
+3. Recall (Sensitivity / True Positive Rate): Proportion of actual positives correctly identified:
+Recall = TP / (TP + FN).
+Recall is critical when false negatives carry severe consequences, such as medical disease detection or fraud detection.
+
+4. Specificity (True Negative Rate): Proportion of actual negatives correctly identified:
+Specificity = TN / (TN + FP).
+False Positive Rate (FPR) is 1 - Specificity = FP / (TN + FP).
+
+5. F1-Score: Harmonic mean of precision and recall, balancing both metrics:
+F1 = 2 * (Precision * Recall) / (Precision + Recall) = 2 * TP / (2 * TP + FP + FN).
+When evaluating multi-class classification, Macro-F1 computes the unweighted arithmetic mean of F1 across classes, treating all classes equally. Micro-F1 aggregates global TP, FP, and FN across all classes, reflecting overall instance-level performance.
+
+6. Receiver Operating Characteristic (ROC) and Area Under the Curve (AUC):
+The ROC curve plots Recall (True Positive Rate) against (1 - Specificity) (False Positive Rate) across all classification thresholds. AUC measures the probability that a randomly chosen positive instance ranks higher than a randomly chosen negative instance.
+
+Regression Metrics:
+1. Mean Absolute Error (MAE): (1/N) * sum(|y_i - y_hat_i|), robust to outliers.
+2. Mean Squared Error (MSE): (1/N) * sum((y_i - y_hat_i)^2), penalizes large errors heavily.
+3. Root Mean Squared Error (RMSE): sqrt(MSE), expressed in the original target units.
+4. Coefficient of Determination (R^2): 1 - sum((y_i - y_hat_i)^2) / sum((y_i - y_bar)^2), measuring the proportion of variance explained by the model.

@@ -1,0 +1,37 @@
+# Data Configuration for ML Education Domain Corpus
+domain: "Machine Learning Education Assistant"
+target_audience: "Undergraduate Engineering Students (TY BTech)"
+
+raw_data_dir: "data/raw"
+interim_data_dir: "data/interim"
+processed_data_dir: "data/processed"
+manifests_dir: "data/manifests"
+eval_data_dir: "data/eval"
+
+splits:
+  train_ratio: 0.80
+  val_ratio: 0.10
+  test_ratio: 0.10
+  random_seed: 42
+
+cleaning:
+  min_char_length: 50
+  max_char_length: 10000
+  dedup_similarity_threshold: 0.85
+  remove_pii: true
+  normalize_unicode: true
+  allowed_languages: ["en"]
+
+sources:
+  - id: "src_ml_curriculum"
+    name: "Undergraduate Machine Learning Core Curriculum"
+    license: "CC-BY-4.0 / Educational Open Access"
+    type: "curriculum_textbook"
+  - id: "src_eval_metrics"
+    name: "Machine Learning Evaluation Metrics and Formulation"
+    license: "Open Educational Resource"
+    type: "reference_notes"
+  - id: "src_course_syllabus"
+    name: "Department Course Syllabus and Practical Handbook"
+    license: "Institutional Open Material"
+    type: "course_metadata"

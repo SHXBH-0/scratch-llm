@@ -1,0 +1,29 @@
+# Tokenizer Configuration
+# Two configurations for comparison as required by rubric (Section 9 & 22)
+
+config_A:
+  name: "BPE_4k"
+  algorithm: "BPE"
+  vocab_size: 4096
+  min_frequency: 2
+  byte_fallback: true
+
+config_B:
+  name: "WordPiece_4k"
+  algorithm: "WordPiece"
+  vocab_size: 4096
+  min_frequency: 2
+
+special_tokens:
+  pad_token: "<|pad|>"
+  eos_token: "<|endoftext|>"
+  unk_token: "<|unk|>"
+  user_token: "<|user|>"
+  assistant_token: "<|assistant|>"
+  system_token: "<|system|>"
+  thought_token: "<|thought|>"
+  tool_call_token: "<|tool_call|>"
+  tool_output_token: "<|tool_output|>"
+
+output_dir: "artifacts/tokenizer"
+selected_config: "config_A"

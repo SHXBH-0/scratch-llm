@@ -1,0 +1,82 @@
+[
+  {
+    "step": 15,
+    "epoch": 15,
+    "train_loss": 2.2574,
+    "val_loss": 2.2574,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  },
+  {
+    "step": 30,
+    "epoch": 30,
+    "train_loss": 1.0463,
+    "val_loss": 1.0463,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  },
+  {
+    "step": 45,
+    "epoch": 45,
+    "train_loss": 0.52,
+    "val_loss": 0.52,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  },
+  {
+    "step": 60,
+    "epoch": 60,
+    "train_loss": 0.2568,
+    "val_loss": 0.2568,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  },
+  {
+    "step": 75,
+    "epoch": 75,
+    "train_loss": 0.1498,
+    "val_loss": 0.1498,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  },
+  {
+    "step": 90,
+    "epoch": 90,
+    "train_loss": 0.0953,
+    "val_loss": 0.0953,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  },
+  {
+    "step": 105,
+    "epoch": 105,
+    "train_loss": 0.0647,
+    "val_loss": 0.0647,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  },
+  {
+    "step": 120,
+    "epoch": 120,
+    "train_loss": 0.0498,
+    "val_loss": 0.0498,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  },
+  {
+    "step": 135,
+    "epoch": 135,
+    "train_loss": 0.0381,
+    "val_loss": 0.0381,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  },
+  {
+    "step": 150,
+    "epoch": 150,
+    "train_loss": 0.0321,
+    "val_loss": 0.0321,
+    "val_ppl": 0.0,
+    "learning_rate": 0.0002
+  }
+]

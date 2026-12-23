@@ -1,0 +1,57 @@
+[
+  {
+    "source_id": "ml_textbook_supervised",
+    "title": "Foundations of Supervised Machine Learning",
+    "filename": "ml_textbook_supervised.txt",
+    "filepath": "data/raw/ml_textbook_supervised.txt",
+    "license": "CC-BY-4.0 Open Educational Resource",
+    "author": "Department of Computer Engineering",
+    "sha256": "683be325a47485a1c74ec7dab37cd56e1d75a42878d095fd52ca06322abef0f2",
+    "char_count": 3072,
+    "word_count": 473
+  },
+  {
+    "source_id": "ml_textbook_neural_networks",
+    "title": "Deep Learning and Neural Architectures",
+    "filename": "ml_textbook_neural_networks.txt",
+    "filepath": "data/raw/ml_textbook_neural_networks.txt",
+    "license": "CC-BY-4.0 Open Educational Resource",
+    "author": "Department of Computer Engineering",
+    "sha256": "8998fd556c3670c14194f2a9f3591f103583e6146addd5da4f91214ea1f3c068",
+    "char_count": 3005,
+    "word_count": 472
+  },
+  {
+    "source_id": "ml_textbook_transformers",
+    "title": "Transformer Architecture and Causal Language Modeling",
+    "filename": "ml_textbook_transformers.txt",
+    "filepath": "data/raw/ml_textbook_transformers.txt",
+    "license": "CC-BY-4.0 Open Educational Resource",
+    "author": "Department of Computer Engineering",
+    "sha256": "c45d75d630b0e6539c7401c2e7d574e20aec3badd5c63667883435545bc5d27c",
+    "char_count": 2545,
+    "word_count": 373
+  },
+  {
+    "source_id": "ml_textbook_evaluation_metrics",
+    "title": "Comprehensive Evaluation Metrics for Machine Learning",
+    "filename": "ml_textbook_evaluation_metrics.txt",
+    "filepath": "data/raw/ml_textbook_evaluation_metrics.txt",
+    "license": "CC-BY-4.0 Open Educational Resource",
+    "author": "Department of Computer Engineering",
+    "sha256": "48c8fff9447d5835be80ed5131728a121c73e163d8198022c1e179d9550f4944",
+    "char_count": 2711,
+    "word_count": 409
+  },
+  {
+    "source_id": "ml_course_handbook",
+    "title": "CS401 Course Handbook and Practical Syllabus",
+    "filename": "ml_course_handbook.txt",
+    "filepath": "data/raw/ml_course_handbook.txt",
+    "license": "Institutional Open Educational Material",
+    "author": "Academic Curriculum Committee",
+    "sha256": "4e9baf9d0d5c71f159daaac47b6aab6a65a4e40497137f02cb17d484d0fe03cf",
+    "char_count": 1941,
+    "word_count": 226
+  }
+]

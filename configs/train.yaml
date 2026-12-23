@@ -1,0 +1,29 @@
+# Training Configuration for Pretraining and SFT
+pretrain:
+  batch_size: 16
+  learning_rate: 5.0e-4
+  min_learning_rate: 1.0e-5
+  warmup_steps: 50
+  max_steps: 300
+  weight_decay: 0.01
+  grad_clip_norm: 1.0
+  eval_interval: 25
+  save_interval: 50
+  seed: 42
+  device: "auto" # 'mps', 'cuda', or 'cpu'
+
+sft:
+  batch_size: 8
+  learning_rate: 2.0e-4
+  min_learning_rate: 1.0e-5
+  warmup_steps: 20
+  max_steps: 150
+  weight_decay: 0.01
+  grad_clip_norm: 1.0
+  eval_interval: 15
+  save_interval: 30
+  seed: 42
+  mask_prompt_loss: true # Compute loss only on assistant / tool responses
+
+checkpoint_dir: "artifacts/checkpoints"
+log_dir: "reports"

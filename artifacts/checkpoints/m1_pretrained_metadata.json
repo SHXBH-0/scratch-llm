@@ -1,0 +1,36 @@
+{
+  "checkpoint_file": "m1_pretrained.pt",
+  "sha256_hash": "a09326633ccceb17b117d7e1b6554e5b38d2d5c4382b70dfb0d237a7f13ddaf3",
+  "step": 300,
+  "epoch": 150,
+  "train_loss": 0.0386,
+  "val_loss": 6.0045,
+  "val_ppl": 405.25,
+  "config": {
+    "model_type": "decoder_only_transformer",
+    "vocab_size": 947,
+    "max_seq_len": 256,
+    "d_model": 256,
+    "n_layers": 4,
+    "n_heads": 4,
+    "d_ff": 1024,
+    "dropout": 0.1,
+    "bias": false,
+    "norm_eps": "1e-5",
+    "activation": "gelu",
+    "tie_weights": true
+  },
+  "parameter_counts": {
+    "total_parameters": 3458304,
+    "trainable_parameters": 3458304,
+    "embedding_parameters": 307968,
+    "transformer_layers_parameters": 3149824,
+    "lm_head_parameters": 0,
+    "weight_tying_active": true,
+    "parameters_millions": 3.458
+  },
+  "extra_metadata": {
+    "model_stage": "M1",
+    "description": "Pretrained domain transformer on ML curriculum"
+  }
+}

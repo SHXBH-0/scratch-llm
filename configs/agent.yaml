@@ -1,0 +1,52 @@
+# Agentic Layer Configuration
+agent:
+  name: "MLEduAgent"
+  version: "1.0.0"
+  max_steps: 5
+  temperature: 0.1
+  timeout_seconds: 10
+  enable_memory: true
+  enable_verifier: true
+
+retrieval:
+  top_k: 3
+  chunk_size: 200
+  chunk_overlap: 30
+  vector_store_path: "artifacts/vector_index/course_knowledge.json"
+  similarity_threshold: 0.25
+
+tools:
+  calculate_metric:
+    enabled: true
+    allowed_metrics:
+      - "accuracy"
+      - "precision"
+      - "recall"
+      - "f1_score"
+      - "specificity"
+      - "mse"
+      - "rmse"
+      - "mae"
+      - "r2"
+
+  analyse_small_csv:
+    enabled: true
+    max_rows: 5000
+    allowed_extensions: [".csv"]
+    allowed_directory: "data/eval"
+
+  query_course_db:
+    enabled: true
+    database_path: "data/eval/course.db"
+    read_only: true
+    timeout: 3.0
+
+  retrieve_course_material:
+    enabled: true
+    max_chunks: 3
+
+safety:
+  reject_prompt_injections: true
+  prevent_destructive_sql: true
+  enforce_read_only_db: true
+  disallow_arbitrary_code: true

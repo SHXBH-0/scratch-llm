@@ -1,0 +1,78 @@
+{
+  "total_documents": 5,
+  "kept_documents": 5,
+  "dropped_documents": 0,
+  "removed_filenames": [],
+  "pairwise_comparisons": [
+    {
+      "doc_a": "ml_course_handbook.txt",
+      "doc_b": "ml_textbook_evaluation_metrics.txt",
+      "similarity": 0.0312,
+      "type": "distinct",
+      "action": "keep"
+    },
+    {
+      "doc_a": "ml_course_handbook.txt",
+      "doc_b": "ml_textbook_neural_networks.txt",
+      "similarity": 0.0704,
+      "type": "distinct",
+      "action": "keep"
+    },
+    {
+      "doc_a": "ml_textbook_evaluation_metrics.txt",
+      "doc_b": "ml_textbook_neural_networks.txt",
+      "similarity": 0.0385,
+      "type": "distinct",
+      "action": "keep"
+    },
+    {
+      "doc_a": "ml_course_handbook.txt",
+      "doc_b": "ml_textbook_supervised.txt",
+      "similarity": 0.069,
+      "type": "distinct",
+      "action": "keep"
+    },
+    {
+      "doc_a": "ml_textbook_evaluation_metrics.txt",
+      "doc_b": "ml_textbook_supervised.txt",
+      "similarity": 0.0548,
+      "type": "distinct",
+      "action": "keep"
+    },
+    {
+      "doc_a": "ml_textbook_neural_networks.txt",
+      "doc_b": "ml_textbook_supervised.txt",
+      "similarity": 0.0655,
+      "type": "distinct",
+      "action": "keep"
+    },
+    {
+      "doc_a": "ml_course_handbook.txt",
+      "doc_b": "ml_textbook_transformers.txt",
+      "similarity": 0.0672,
+      "type": "distinct",
+      "action": "keep"
+    },
+    {
+      "doc_a": "ml_textbook_evaluation_metrics.txt",
+      "doc_b": "ml_textbook_transformers.txt",
+      "similarity": 0.0359,
+      "type": "distinct",
+      "action": "keep"
+    },
+    {
+      "doc_a": "ml_textbook_neural_networks.txt",
+      "doc_b": "ml_textbook_transformers.txt",
+      "similarity": 0.048,
+      "type": "distinct",
+      "action": "keep"
+    },
+    {
+      "doc_a": "ml_textbook_supervised.txt",
+      "doc_b": "ml_textbook_transformers.txt",
+      "similarity": 0.0516,
+      "type": "distinct",
+      "action": "keep"
+    }
+  ]
+}

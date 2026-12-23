@@ -1,0 +1,19 @@
+Course Code: CS401
+Course Name: Machine Learning & Intelligent Systems
+Credits: 4 (Theory: 3, Lab: 1)
+Academic Level: Third Year Bachelor of Technology (TY BTech)
+
+Unit 1: Introduction to Machine Learning & Data Preprocessing
+Types of learning: Supervised, Unsupervised, Semi-supervised, Reinforcement Learning. Feature engineering, missing value imputation (mean, median, KNN), categorical variable encoding (One-Hot, Target), feature scaling (StandardScaler, MinMaxScaler). Avoiding data leakage: split data before applying transformations.
+
+Unit 2: Linear and Tree-based Models
+Ordinary Least Squares linear regression, ridge (L2) and lasso (L1) regularization, elastic net. Logistic regression, odds ratio, ROC analysis. Decision trees, CART algorithm, entropy, information gain, pruning. Random Forests, out-of-bag error, feature importance. Gradient boosting machines, learning rate shrinkage, early stopping.
+
+Unit 3: Deep Learning Architectures
+Perceptrons, forward propagation, activation functions (Sigmoid, Tanh, ReLU, GELU). Loss functions: MSE, Binary Cross-Entropy, Categorical Cross-Entropy. Backpropagation algorithm, stochastic gradient descent, Adam optimizer. Regularization: Dropout, Batch Normalization, Layer Normalization.
+
+Unit 4: Sequence Models and Transformers
+Recurrent Neural Networks (RNN), vanishing gradients, Long Short-Term Memory (LSTM), Gated Recurrent Units (GRU). Self-attention mechanism, Scaled Dot-Product Attention, Multi-Head Attention, Causal Masking, Positional Encodings. Decoder-only Transformers, autoregressive text generation, pretraining and supervised fine-tuning (SFT).
+
+Unit 5: Agentic Systems and Responsible AI
+Retrieval-Augmented Generation (RAG), vector embeddings, cosine similarity, semantic search. Autonomous agents, ReAct framework, structured tool execution, safe sandboxing. AI ethics, fairness metrics (disparate impact, equal opportunity), model explainability (SHAP, LIME).

@@ -1,0 +1,26 @@
+The Transformer architecture, introduced by Vaswani et al. in 'Attention Is All You Need', replaces recurrence with attention mechanisms to model sequence dependencies in constant sequential operations. In autoregressive language modeling, a Decoder-Only Transformer generates tokens one at a time by predicting the conditional probability distribution P(x_t | x_1, ..., x_(t-1)).
+
+Scaled Dot-Product Attention operates on query matrix Q, key matrix K, and value matrix V. For sequence length T and head dimension d_k:
+Attention(Q, K, V) = softmax( (Q K^T) / sqrt(d_k) + M ) V
+Here, M is the causal attention mask. In causal language modeling, tokens must not attend to future positions. The causal mask M is an upper-triangular matrix with 0 on and below the diagonal and -infinity above the diagonal. When added to the scaled dot product before softmax, future positions receive a probability of zero, ensuring strict autoregressive causality.
+
+Multi-Head Attention (MHA) splits the model dimension d_model into h heads of dimension d_k = d_model / h. Each head computes attention in parallel:
+MultiHead(Q, K, V) = Concat(head_1, ..., head_h) W_O
+where head_i = Attention(Q W_i^Q, K W_i^K, V W_i^V). Multi-head attention allows the model to attend to information at different positions and representation subspaces simultaneously.
+
+Positional Encoding informs the permutation-equivariant attention mechanism of token order.
+Learned positional embeddings assign a trainable vector p_pos in R^(d_model) to each position pos in [0, max_seq_len - 1]. The token embedding and positional embedding are summed: x_0 = TokenEmbed(x) + PosEmbed(pos).
+Rotary Position Embedding (RoPE) encodes relative position by rotating query and key vectors in complex 2D subspaces.
+
+In a Transformer Block with Pre-LayerNorm:
+Given input x_l:
+x_norm1 = LayerNorm(x_l)
+x_attn = MultiHeadAttention(x_norm1, x_norm1, x_norm1) + x_l
+x_norm2 = LayerNorm(x_attn)
+x_ffn = FeedForward(x_norm2) + x_attn
+x_(l+1) = x_ffn
+The Feed-Forward Network (FFN) consists of two linear transformations with an activation in between: FFN(z) = GELU(z W_1 + b_1) W_2 + b_2, typically expanding d_model to 4 * d_model before projecting back.
+
+Pretraining Loss: Causal language models are trained via next-token prediction using Cross-Entropy loss over the vocabulary:
+L = -(1/T) * sum_{t=1}^T log P(x_t | x_<t; theta)
+Perplexity (PPL) is the exponentiated cross-entropy loss: PPL = exp(L). Lower perplexity indicates that the model assigns higher probability to ground-truth token sequences.

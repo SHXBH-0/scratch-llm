@@ -1,0 +1,16 @@
+[
+  {
+    "source_id": "SRC_ML_001",
+    "title": "Undergraduate Machine Learning Course Curriculum",
+    "publisher": "Academic Faculty Board",
+    "license": "CC-BY-4.0",
+    "sha256": "4153209348beeaa577561b498f4b09614e3f4e8e9fe6f6b9bf9ad065b21398d2",
+    "characters": 4237,
+    "topics": [
+      "regularization",
+      "neural_networks",
+      "transformers",
+      "evaluation_metrics"
+    ]
+  }
+]

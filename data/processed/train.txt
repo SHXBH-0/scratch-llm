@@ -1,0 +1,36 @@
+
+Unit 1: Fundamentals of Supervised Learning and Regularization.
+Supervised learning algorithms infer a mathematical mapping from input features x to continuous or categorical targets y.
+In linear regression, the hypothesis is h_theta(x) = theta^T x. Ordinary least squares minimizes the mean squared error.
+To combat overfitting and control parameter variance in high-dimensional feature spaces, regularization penalties are introduced.
+L2 regularization (Ridge regression) appends the squared Euclidean norm of parameter weights to the cost function: lambda * ||theta||_2^2.
+Ridge regression shrinks parameter coefficients smoothly toward zero but never forces them to exact zero.
+In contrast, L1 regularization (Lasso regression) appends the absolute norm: lambda * ||theta||_1.
+Because the L1 diamond constraint boundary possesses sharp non-differentiable corners along coordinate axes,
+it drives uninformative feature weights strictly to zero, effectively performing automatic feature selection and inducing parameter sparsity.
+The bias-variance tradeoff dictates that increasing regularization strength lambda elevates model bias while reducing model variance.
+
+Unit 2: Deep Neural Networks, Backpropagation, and Activation Functions.
+Artificial neural networks consist of layered compositions of linear projections followed by non-linear activation functions.
+In forward propagation through layer l, the activation is a^[l] = g(z^[l]) where z^[l] = W^[l] a^[l-1] + b^[l].
+The backpropagation algorithm evaluates partial derivatives of the scalar loss with respect to all layer parameters via the chain rule.
+Saturating activation functions such as Sigmoid and Hyperbolic Tangent (Tanh) present severe vanishing gradient difficulties in deep architectures.
+Because the maximum derivative of the logistic sigmoid is 0.25, multiplying derivatives across consecutive layers causes early gradients to vanish exponentially.
+The Rectified Linear Unit (ReLU), defined as g(z) = max(0, z), solves this by providing a constant gradient of 1 for all positive inputs.
+The Gaussian Error Linear Unit (GELU) weights inputs by their standard Gaussian cumulative probability: GELU(x) = x * Phi(x),
+offering smooth, non-monotonic probabilistic activation widely utilized in modern language models.
+Dropout regularizes neural networks by zeroing out hidden activations with probability p during training,
+preventing co-adaptation of features and behaving like an ensemble of exponentially many thinned sub-networks.
+
+Unit 3: Transformer Architecture and Causal Language Modeling.
+The Transformer replaces recurrence entirely with multi-head self-attention mechanisms.
+Scaled Dot-Product Attention is formulated as: Attention(Q, K, V) = softmax((Q K^T) / sqrt(d_k)) * V.
+In autoregressive language modeling, causal masking ensures that position i cannot attend to subsequent positions j > i.
+This is implemented by adding an upper-triangular mask of -inf before the softmax step.
+Pre-LayerNorm architecture stabilizes gradient flow in deep networks compared to Post-LayerNorm.
+Feed-forward blocks expand representations typically by 4x using GELU non-linearities.
+Weight tying between token embeddings and the unembedding language modeling head reduces parameter redundancy and regularizes representations.
+
+Unit 4: Machine Learning Evaluation Metrics and Diagnostic Formulations.
+Binary classification outcomes are partitioned into True Positives (TP), False Positives (FP), False Negatives (FN), and True Negatives (TN).
+Precision = TP / (TP + FP), measuring exactness and the proportion of predicted positives 

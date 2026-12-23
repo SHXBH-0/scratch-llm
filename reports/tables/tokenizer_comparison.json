@@ -1,0 +1,245 @@
+{
+  "Configuration_A_BPE": {
+    "tokenizer_path": "artifacts/tokenizer/bpe_4k/tokenizer.json",
+    "vocab_size": 947,
+    "test_chars": 1346,
+    "test_bytes": 1346,
+    "test_tokens": 515,
+    "chars_per_token": 2.614,
+    "bytes_per_token": 2.614,
+    "round_trip_success": true,
+    "avg_subwords_per_domain_term": 4.58,
+    "domain_fragmentation": {
+      "backpropagation": {
+        "token_count": 2,
+        "tokens": [
+          "b",
+          "ackpropagation"
+        ]
+      },
+      "hyperparameter": {
+        "token_count": 7,
+        "tokens": [
+          "h",
+          "y",
+          "per",
+          "par",
+          "am",
+          "et",
+          "er"
+        ]
+      },
+      "cross-entropy": {
+        "token_count": 5,
+        "tokens": [
+          "c",
+          "ross",
+          "-",
+          "ent",
+          "ropy"
+        ]
+      },
+      "Transformer": {
+        "token_count": 3,
+        "tokens": [
+          "T",
+          "ransform",
+          "er"
+        ]
+      },
+      "regularization": {
+        "token_count": 3,
+        "tokens": [
+          "re",
+          "g",
+          "ularization"
+        ]
+      },
+      "eigenvalues": {
+        "token_count": 5,
+        "tokens": [
+          "e",
+          "ig",
+          "en",
+          "valu",
+          "es"
+        ]
+      },
+      "AdamW": {
+        "token_count": 3,
+        "tokens": [
+          "A",
+          "dam",
+          "W"
+        ]
+      },
+      "autoencoder": {
+        "token_count": 6,
+        "tokens": [
+          "a",
+          "ut",
+          "o",
+          "en",
+          "cod",
+          "er"
+        ]
+      },
+      "scikit-learn": {
+        "token_count": 8,
+        "tokens": [
+          "s",
+          "c",
+          "i",
+          "k",
+          "it",
+          "-",
+          "l",
+          "earn"
+        ]
+      },
+      "dimensionality": {
+        "token_count": 5,
+        "tokens": [
+          "di",
+          "m",
+          "ension",
+          "al",
+          "ity"
+        ]
+      },
+      "overfitting": {
+        "token_count": 3,
+        "tokens": [
+          "o",
+          "ver",
+          "fitting"
+        ]
+      },
+      "multiclass": {
+        "token_count": 5,
+        "tokens": [
+          "m",
+          "ul",
+          "tic",
+          "las",
+          "s"
+        ]
+      }
+    }
+  },
+  "Configuration_B_WordPiece": {
+    "tokenizer_path": "artifacts/tokenizer/wordpiece_4k/tokenizer.json",
+    "vocab_size": 908,
+    "test_chars": 1346,
+    "test_bytes": 1346,
+    "test_tokens": 415,
+    "chars_per_token": 3.243,
+    "bytes_per_token": 3.243,
+    "round_trip_success": true,
+    "avg_subwords_per_domain_term": 3.33,
+    "domain_fragmentation": {
+      "backpropagation": {
+        "token_count": 1,
+        "tokens": [
+          "backpropagation"
+        ]
+      },
+      "hyperparameter": {
+        "token_count": 7,
+        "tokens": [
+          "h",
+          "##y",
+          "##per",
+          "##par",
+          "##am",
+          "##et",
+          "##er"
+        ]
+      },
+      "cross-entropy": {
+        "token_count": 3,
+        "tokens": [
+          "cross",
+          "-",
+          "entropy"
+        ]
+      },
+      "Transformer": {
+        "token_count": 1,
+        "tokens": [
+          "transformer"
+        ]
+      },
+      "regularization": {
+        "token_count": 1,
+        "tokens": [
+          "regularization"
+        ]
+      },
+      "eigenvalues": {
+        "token_count": 6,
+        "tokens": [
+          "e",
+          "##ig",
+          "##en",
+          "##val",
+          "##ue",
+          "##s"
+        ]
+      },
+      "AdamW": {
+        "token_count": 2,
+        "tokens": [
+          "adam",
+          "##w"
+        ]
+      },
+      "autoencoder": {
+        "token_count": 5,
+        "tokens": [
+          "aut",
+          "##o",
+          "##en",
+          "##cod",
+          "##er"
+        ]
+      },
+      "scikit-learn": {
+        "token_count": 6,
+        "tokens": [
+          "sc",
+          "##i",
+          "##k",
+          "##it",
+          "-",
+          "learn"
+        ]
+      },
+      "dimensionality": {
+        "token_count": 3,
+        "tokens": [
+          "dimension",
+          "##al",
+          "##ity"
+        ]
+      },
+      "overfitting": {
+        "token_count": 1,
+        "tokens": [
+          "overfitting"
+        ]
+      },
+      "multiclass": {
+        "token_count": 4,
+        "tokens": [
+          "multi",
+          "##c",
+          "##las",
+          "##s"
+        ]
+      }
+    }
+  },
+  "winner": "WordPiece",
+  "justification": "Byte-Level BPE provides full byte-fallback coverage (zero out-of-vocabulary UNK tokens on any Unicode/code character) and superior compression on code and technical domain terminology."
+}

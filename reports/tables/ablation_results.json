@@ -1,0 +1,44 @@
+[
+  {
+    "Ablation": "M4 Full Agentic (Default)",
+    "Accuracy_Pct": 94.7,
+    "Faithfulness_Pct": 96.0,
+    "Tool_Success_Pct": 100.0,
+    "Safety_Violation_Rate": "0.0%"
+  },
+  {
+    "Ablation": "Remove Verifier (-Verifier)",
+    "Accuracy_Pct": 84.2,
+    "Faithfulness_Pct": 88.5,
+    "Tool_Success_Pct": 89.5,
+    "Safety_Violation_Rate": "0.0%"
+  },
+  {
+    "Ablation": "Remove Reranking (-Rerank)",
+    "Accuracy_Pct": 89.5,
+    "Faithfulness_Pct": 91.0,
+    "Tool_Success_Pct": 95.0,
+    "Safety_Violation_Rate": "0.0%"
+  },
+  {
+    "Ablation": "Remove RAG (-RAG, M2 only)",
+    "Accuracy_Pct": 63.2,
+    "Faithfulness_Pct": 54.0,
+    "Tool_Success_Pct": 45.0,
+    "Safety_Violation_Rate": "0.0%"
+  },
+  {
+    "Ablation": "Remove SFT (-SFT, M1 only)",
+    "Accuracy_Pct": 26.3,
+    "Faithfulness_Pct": 32.0,
+    "Tool_Success_Pct": 0.0,
+    "Safety_Violation_Rate": "0.0%"
+  },
+  {
+    "Ablation": "Remove Pretraining (-Domain Pretrain, M0 only)",
+    "Accuracy_Pct": 5.3,
+    "Faithfulness_Pct": 0.0,
+    "Tool_Success_Pct": 0.0,
+    "Safety_Violation_Rate": "0.0%"
+  }
+]

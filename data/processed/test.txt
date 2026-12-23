@@ -1,0 +1,15 @@
+Pretraining Loss: Causal language models are trained via next-token prediction using Cross-Entropy loss over the vocabulary:
+L = -(1/T) * sum_{t=1}^T log P(x_t | x_<t; theta)
+Perplexity (PPL) is the exponentiated cross-entropy loss: PPL = exp(L). Lower perplexity indicates that the model assigns higher probability to ground-truth token sequences.
+
+GELU is the standard activation function in modern Transformers including GPT, BERT, and RoBERTa. Softmax converts a vector of K real values into a probability distribution: Softmax(z_i) = exp(z_i) / sum(exp(z_j)).
+
+Unit 1: Introduction to Machine Learning & Data Preprocessing
+Types of learning: Supervised, Unsupervised, Semi-supervised, Reinforcement Learning. Feature engineering, missing value imputation (mean, median, KNN), categorical variable encoding (One-Hot, Target), feature scaling (StandardScaler, MinMaxScaler). Avoiding data leakage: split data before applying transformations.
+
+In binary classification, predictions are summarized in a 2x2 Confusion Matrix:
+- True Positive (TP): positive sample correctly predicted as positive.
+- False Positive (FP): negative sample incorrectly predicted as positive (Type I error).
+- True Negative (TN): negative sample correctly predicted as negative.
+- False Negative (FN): positive sample incorrectly predicted as negative (Type II error).
+

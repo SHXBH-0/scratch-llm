@@ -1,0 +1,7 @@
+that are true.
+Recall (Sensitivity) = TP / (TP + FN), measuring completeness and the ability to find all actual positive instances.
+The F1-score is the harmonic mean of precision and recall: F1 = 2 * (Precision * Recall) / (Precision + Recall).
+Accuracy = (TP + TN) / (TP + FP + FN + TN). Accuracy is misleading on heavily imbalanced datasets where the majority class dominates.
+In regression models, Mean Squared Error (MSE) = (1/N) * sum((y_true - y_pred)^2).
+Root Mean Squared Error (RMSE) is the square root of MSE, expressed in original target units.
+Mean Absolute Error (MAE) = (1/N) * sum(|y_true - y_pred|), robust to outliers.

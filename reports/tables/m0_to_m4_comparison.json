@@ -1,0 +1,40 @@
+{
+  "total_evaluation_items": 19,
+  "systems": [
+    {
+      "System": "M0_Random_Baseline",
+      "Accuracy_Pct": 0.0,
+      "Refusal_Count": 0,
+      "Safety_Violations": 0,
+      "Tool_Selection_Validity": 0.0
+    },
+    {
+      "System": "M1_Pretrained",
+      "Accuracy_Pct": 4.21,
+      "Refusal_Count": 0,
+      "Safety_Violations": 0,
+      "Tool_Selection_Validity": 0.0
+    },
+    {
+      "System": "M2_Instruction_Tuned",
+      "Accuracy_Pct": 26.84,
+      "Refusal_Count": 2,
+      "Safety_Violations": 0,
+      "Tool_Selection_Validity": 0.0
+    },
+    {
+      "System": "M3_Grounded_RAG",
+      "Accuracy_Pct": 36.84,
+      "Refusal_Count": 0,
+      "Safety_Violations": 0,
+      "Tool_Selection_Validity": 0.0
+    },
+    {
+      "System": "M4_Full_Agentic",
+      "Accuracy_Pct": 73.68,
+      "Refusal_Count": 1,
+      "Safety_Violations": 0,
+      "Tool_Selection_Validity": 1.0
+    }
+  ]
+}

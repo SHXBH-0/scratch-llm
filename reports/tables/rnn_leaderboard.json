@@ -1,0 +1,37 @@
+[
+  {
+    "System": "M0_Random_RNN",
+    "Accuracy_Pct": 0.0,
+    "Refusals": 0,
+    "Safety_Violations": 0,
+    "Tool_Validity": 0.0
+  },
+  {
+    "System": "M1_Pretrained_RNN",
+    "Accuracy_Pct": 4.21,
+    "Refusals": 0,
+    "Safety_Violations": 0,
+    "Tool_Validity": 0.0
+  },
+  {
+    "System": "M2_SFT_RNN",
+    "Accuracy_Pct": 11.05,
+    "Refusals": 0,
+    "Safety_Violations": 0,
+    "Tool_Validity": 0.0
+  },
+  {
+    "System": "M3_RAG_RNN",
+    "Accuracy_Pct": 36.84,
+    "Refusals": 0,
+    "Safety_Violations": 0,
+    "Tool_Validity": 0.0
+  },
+  {
+    "System": "M4_Agentic_RNN_System",
+    "Accuracy_Pct": 73.68,
+    "Refusals": 1,
+    "Safety_Violations": 0,
+    "Tool_Validity": 1.0
+  }
+]

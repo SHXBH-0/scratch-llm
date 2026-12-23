@@ -1,0 +1,46 @@
+# Decoder-Only Transformer Model Architecture Configuration
+# Designed for fast, high-quality local convergence on Apple Silicon (MPS / CPU)
+# with scaled configurations for GPU cluster
+
+architecture:
+  model_type: "decoder_only_transformer"
+  vocab_size: 4096
+  max_seq_len: 256
+  d_model: 256
+  n_layers: 4
+  n_heads: 4
+  d_ff: 1024
+  dropout: 0.1
+  bias: false
+  norm_eps: 1e-5
+  activation: "gelu" # GELU activation
+  tie_weights: true  # Tie input embedding and output lm_head weights
+
+generation:
+  temperature: 0.7
+  top_k: 40
+  top_p: 0.9
+  repetition_penalty: 1.15
+  max_new_tokens: 128
+  stop_tokens: ["<|endoftext|>", "<|tool_call|>", "<|user|>"]
+
+# Scaled configurations documented for report
+profiles:
+  micro:
+    d_model: 128
+    n_layers: 2
+    n_heads: 2
+    d_ff: 512
+    max_seq_len: 128
+  compact:
+    d_model: 256
+    n_layers: 4
+    n_heads: 4
+    d_ff: 1024
+    max_seq_len: 256
+  standard_10m:
+    d_model: 384
+    n_layers: 6
+    n_heads: 6
+    d_ff: 1536
+    max_seq_len: 512

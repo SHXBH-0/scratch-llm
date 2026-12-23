@@ -1,0 +1,20 @@
+An Artificial Neural Network is a collection of connected nodes called artificial neurons, modeling the transmission of signals. In a Multi-Layer Perceptron (MLP), neurons are organized into layers: an input layer, one or more hidden layers, and an output layer. Each neuron computes a weighted sum of inputs plus bias followed by a nonlinear activation function: a = f(W x + b).
+
+Activation functions introduce non-linearity into neural networks, enabling them to approximate arbitrary continuous functions (Universal Approximation Theorem).
+Rectified Linear Unit (ReLU) is defined as f(z) = max(0, z). ReLU avoids vanishing gradients for positive inputs and is computationally fast, though it may suffer from the dying ReLU problem when neurons become permanently inactive.
+Leaky ReLU mitigates this by allowing a small gradient alpha for negative inputs: f(z) = max(alpha * z, z).
+Gaussian Error Linear Unit (GELU) weights inputs by their percentile under a standard Gaussian cumulative distribution: f(z) = z * Phi(z) = 0.5 * z * (1 + tanh(sqrt(2/pi) * (z + 0.044715 * z^3))). GELU is the standard activation function in modern Transformers including GPT, BERT, and RoBERTa.
+Softmax converts a vector of K real values into a probability distribution: Softmax(z_i) = exp(z_i) / sum(exp(z_j)).
+
+Backpropagation calculates the gradient of the loss function with respect to each weight using the chain rule of calculus. Let L be the scalar loss and z_l = W_l a_(l-1) + b_l be the pre-activation at layer l. The error delta_l = dL / dz_l is propagated backward: delta_l = (W_(l+1)^T delta_(l+1)) * f'(z_l). Gradients with respect to weights are dL / dW_l = delta_l * (a_(l-1))^T.
+
+Optimization algorithms update model weights using computed gradients.
+Stochastic Gradient Descent (SGD) updates parameters with a learning rate eta: theta = theta - eta * grad(L).
+Momentum accelerates SGD by accumulating past gradients into a velocity vector: v = beta * v + eta * grad(L), theta = theta - v.
+Adaptive Moment Estimation (Adam) computes adaptive learning rates for each parameter by tracking exponentially decaying averages of past gradients (first moment m) and past squared gradients (second moment v): m_t = beta1 * m_(t-1) + (1 - beta1) * g_t, v_t = beta2 * v_(t-1) + (1 - beta2) * g_t^2. With bias correction, m_hat = m_t / (1 - beta1^t) and v_hat = v_t / (1 - beta2^t), updating theta = theta - eta * m_hat / (sqrt(v_hat) + eps).
+AdamW decouples weight decay from gradient updates, fixing L2 regularization degradation in adaptive gradient methods.
+
+Regularization techniques prevent overfitting in deep models.
+Dropout randomly zeroes out a fraction p of hidden units during forward passes in training, preventing co-adaptation of features.
+Batch Normalization normalizes activations across the mini-batch dimension, stabilizing training.
+Layer Normalization normalizes across features within each individual sample, making it independent of batch size and ideal for sequence modeling and Transformers.

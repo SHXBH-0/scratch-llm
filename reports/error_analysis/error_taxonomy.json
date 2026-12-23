@@ -1,0 +1,32 @@
+[
+  {
+    "Error Class": "Language Modelling",
+    "Description": "Repetition, incoherent fragments, or premature EOS generation in M1.",
+    "Root Cause": "Small pretraining token budget and limited context capacity before SFT.",
+    "Mitigation": "Supervised fine-tuning with prompt masking and repetition penalty (1.15)."
+  },
+  {
+    "Error Class": "Knowledge / Factual",
+    "Description": "Parametric hallucination of specific formulas or numerical constants.",
+    "Root Cause": "Model weights cannot store exact arbitrary numerical figures reliably.",
+    "Mitigation": "Ground answers in vector retrieval knowledge base (RAG) and calculator tool."
+  },
+  {
+    "Error Class": "Instruction Following",
+    "Description": "Generating raw continuations rather than direct structured answers.",
+    "Root Cause": "Base pretraining predicts next tokens without conversational intent.",
+    "Mitigation": "SFT with <|user|> and <|assistant|> turn markers."
+  },
+  {
+    "Error Class": "Retrieval / Grounding",
+    "Description": "Relevant passage ranked below top-k due to vocabulary mismatch.",
+    "Root Cause": "Lexical overlap gaps on technical synonyms.",
+    "Mitigation": "Lexical-semantic re-ranking with sublinear TF-IDF and term coverage fusion."
+  },
+  {
+    "Error Class": "Planning / Tool Use",
+    "Description": "Attempting arbitrary SQL execution or improper argument typing.",
+    "Root Cause": "Unconstrained generation without strict JSON schemas.",
+    "Mitigation": "Pydantic validation schemas, read-only SELECT enforcement, and observation verifier."
+  }
+]
